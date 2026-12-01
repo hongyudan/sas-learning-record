@@ -1,0 +1,20 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          DATA example3_3;
+4          INPUT group $ grade $;
+5          CARDS;
+54         ;
+NOTE: DATA WORK.EXAMPLE3_3
+
+NOTE: Processing inline DATALINES (48 lines)
+
+NOTE: The data set WORK.EXAMPLE3_3 has 48 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+55         PROC FREQ;
+56         TABLES group * grade;
+57         RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
