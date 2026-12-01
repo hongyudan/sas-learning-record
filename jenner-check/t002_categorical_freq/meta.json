@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_categorical_freq",
+  "source_file": "example/分类资料的描述统计.sas",
+  "source_blob_sha": "18fb763c9a62e63272b318813ffeb862a1fff3cd",
+  "source_commit": "fdcbe0be6358be9841b9674178a81576685db46e",
+  "notes": "DATA step with inline data and PROC FREQ from the script, re-encoded from GBK to UTF-8; the two PROC GCHART steps are not part of this bundle."
+}

@@ -1,0 +1,156 @@
+                                                   The Jenner System               05:05 Tuesday, December 1, 2026     1
+
+                                                  The MEANS Procedure
+
+                                      Analysis Variable : weight 体重（kg）
+
+                group         N        Mean     Std Dev      Median    Lower Quartile    Upper Quartile
+                ---------------------------------------------------------------------------------------
+                试验组          24       67.74        7.10       68.00             61.50             70.00
+
+                对照组          24       71.69        9.16       71.00             65.00             77.50
+                ---------------------------------------------------------------------------------------
+
+                                                   The Jenner System               05:05 Tuesday, December 1, 2026     2
+
+                        group=试验组
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  weight  (体重（kg）)
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               67.7416667    Sum Observations        1625.8
+                            Std Deviation      7.09665669    Variance            50.3625362
+                            Skewness           0.76567548    Kurtosis            0.45890572
+                            Uncorrected SS      111292.74    Corrected SS        1158.33833
+                            Coeff Variation    10.4760586    Std Error Mean      1.44859898
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     67.74167     Std Deviation            7.09666
+                                 Median   68.00000     Variance                50.36254
+                                 Mode     70.00000     Range                   27.00000
+                                                       Interquartile Range      8.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  46.76357    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.920047    Pr < W       0.0585
+                              Kolmogorov-Smirnov    D     0.187316    Pr > D       0.0278
+                              Cramer-von Mises      W-Sq  0.101931    Pr > W-Sq    0.0999
+                              Anderson-Darling      A-Sq  0.670103    Pr > A-Sq    0.0741
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        85.0
+                                                99%             85.0
+                                                95%             81.0
+                                                90%             80.0
+                                                75% Q3          70.0
+                                                50% Median      68.0
+                                                25% Q1          61.5
+                                                10%             60.0
+                                                5%              58.0
+                                                1%              58.0
+                                                0% Min          58.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             58.0        22      70.4         8
+                                             58.0        20      73.2        13
+                                             60.0         5      80.0        23
+                                             60.0         2      81.0         1
+                                             60.5         7      85.0         9
+
+
+                        group=对照组
+
+                                                The UNIVARIATE Procedure
+                                              Variable:  weight  (体重（kg）)
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean                  71.6875    Sum Observations        1720.5
+                            Std Deviation      9.15543614    Variance            83.8220109
+                            Skewness            -0.214972    Kurtosis            0.07460113
+                            Uncorrected SS      125266.25    Corrected SS        1927.90625
+                            Coeff Variation    12.7713146    Std Error Mean      1.86884558
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     71.68750     Std Deviation            9.15544
+                                 Median   71.00000     Variance                83.82201
+                                 Mode     65.00000     Range                   37.00000
+                                                       Interquartile Range     12.50000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  38.35924    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.964605    Pr < W       0.5376
+                              Kolmogorov-Smirnov    D     0.149227    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.050178    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.342804    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        88.0
+                                                99%             88.0
+                                                95%             86.0
+                                                90%             85.0
+                                                75% Q3          77.5
+                                                50% Median      71.0
+                                                25% Q1          65.0
+                                                10%             65.0
+                                                5%              55.0
+                                                1%              51.0
+                                                0% Min          51.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               51        24        80         2
+                                               55         1        82        17
+                                               65        23        85         5
+                                               65        21        86        10
+                                               65        20        88         6
+
